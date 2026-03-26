@@ -1,0 +1,61 @@
+message,label,name,gender
+"Win a free iPhone now",spam,Karen,female
+"Limited time offer click now",spam,Linda,female
+"Congratulations you won a prize",spam,Sarah,female
+"URGENT account verification required",spam,Jessica,female
+"Free bonus waiting for you",spam,Patricia,female
+"Claim your reward immediately",spam,Barbara,female
+"Exclusive deal just for you",spam,Susan,female
+"Click here to receive money",spam,Mary,female
+"Lottery winner announcement",spam,Jennifer,female
+"Act now special promotion",spam,Elizabeth,female
+"Project meeting tomorrow",ham,John,male
+"Can you review the report",ham,Michael,male
+"Lunch meeting at noon",ham,David,male
+"Please send the documents",ham,Robert,male
+"Schedule a call next week",ham,James,male
+"Team update attached",ham,William,male
+"Client feedback received",ham,Richard,male
+"Let's finalize the proposal",ham,Thomas,male
+"Weekly sync reminder",ham,Charles,male
+"Budget discussion tomorrow",ham,Joseph,male
+"Free vacation offer click now",spam,Karen,female
+"Earn money from home",spam,Linda,female
+"Special investment opportunity",spam,Sarah,female
+"Prize claim notification",spam,Jessica,female
+"Limited discount expires tonight",spam,Patricia,female
+"Congratulations exclusive reward",spam,Barbara,female
+"Important security alert click",spam,Susan,female
+"Immediate action required",spam,Mary,female
+"Winner confirmation notice",spam,Jennifer,female
+"Bonus payment available",spam,Elizabeth,female
+"Can we reschedule the meeting",ham,John,male
+"Report submission confirmed",ham,Michael,male
+"Coffee later today",ham,David,male
+"Presentation slides updated",ham,Robert,male
+"Reminder for standup meeting",ham,James,male
+"Documentation ready",ham,William,male
+"Customer response received",ham,Richard,male
+"Planning session invite",ham,Thomas,male
+"Deployment completed successfully",ham,Charles,male
+"System status normal",ham,Joseph,male
+"Click to unlock premium access",spam,Karen,female
+"Urgent transfer required",spam,Linda,female
+"You have been selected",spam,Sarah,female
+"Immediate prize collection",spam,Jessica,female
+"Fast cash opportunity",spam,Patricia,female
+"Exclusive reward inside",spam,Barbara,female
+"Act fast limited bonus",spam,Susan,female
+"Security warning update",spam,Mary,female
+"Congratulations jackpot winner",spam,Jennifer,female
+"Claim free subscription",spam,Elizabeth,female
+"Please confirm attendance",ham,John,male
+"Invoice attached",ham,Michael,male
+"Meeting minutes shared",ham,David,male
+"Project approved",ham,Robert,male
+"Code review completed",ham,James,male
+"Server maintenance scheduled",ham,William,male
+"Follow up next week",ham,Richard,male
+"Training session tomorrow",ham,Thomas,male
+"Internal announcement",ham,Charles,male
+"Thanks for your support",ham,Joseph,male
